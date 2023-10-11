@@ -1,8 +1,8 @@
 # root & sudo 
 * ~# apt install sudo
-* ~# sudo usermod -aG sudo Admin
+* ~# sudo usermod -aG sudo \<admin>
 * "_PermitRootLogin no_" in /etc/ssh/sshd_config
-* ssh-copy-id -p Port Admin@Server
+* ssh-copy-id -p \<port> \<admin>@\<server>
 
 # grub
 1. ~# vi /etc/default/grub
