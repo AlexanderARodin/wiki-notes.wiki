@@ -12,4 +12,7 @@
    * GRUB_GFXPAYLOAD_LINUX=800X600
 2. ~# update-grub
 
-
+# musthave utils
+* ~# apt install -y neovim mc make git
+* ~# apt install -y tmux
+* ~# apt install -y tcpdump traceroute
