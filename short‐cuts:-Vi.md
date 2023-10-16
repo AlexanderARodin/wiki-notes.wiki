@@ -1,4 +1,4 @@
-1. File operations
+1. ## File operations
    * :q		quit (fails if anything has changed)
    * :q!		quit without saving
    * :wq		write (save) and quit
@@ -20,7 +20,7 @@
    * c-wv		Split windows vertically
 
 
-2. Navigation
+2. ## Navigation
    * hjkl		left/down/up/right
    * \<return>		line down
    * c-u/c-d		jump page up/down
@@ -39,7 +39,7 @@
    * $		end of line
    * G		Go To command (prefix with number
 
-3. Searching
+3. ## Searching
    * f/F?		forward/backward on char ?
    * t/T?		forward/backward till char ?
    * ;/,		forward/backward on\till next char ?
@@ -49,7 +49,7 @@
    * n/N		search next/prev word
 
 
-4. Editing
+4. ## Editing
    * x/X		delete (cut) current character under/before cursor
    * dd	delete (cut) a line
    * dw	delete (cut) the current word
@@ -74,7 +74,7 @@
 
 
 #### Two simple steps:
-1. Movement/editing/writing Hotkeys:
+1. ## Movement/editing/writing Hotkeys:
    * ea	append at end of word
    * J	join line below to the current one
    * cc	change (replace) an entire line
