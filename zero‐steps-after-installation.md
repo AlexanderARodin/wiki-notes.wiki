@@ -16,3 +16,6 @@
   * ~# apt install -y neovim mc make git
   * ~# apt install -y tmux
   * ~# apt install -y tcpdump traceroute
+* ## others
+  * ~# apt install -y squashfs-tools squashfs-tools-ng
+  * ~# apt install -y ntfs-3g
