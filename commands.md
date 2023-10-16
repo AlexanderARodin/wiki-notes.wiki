@@ -3,5 +3,5 @@
 
 
 * ## git
-  * ### config
-    * ~$ git config --global init.defaultBranch \<branchName>
+  ### config
+  * ~$ git config --global init.defaultBranch \<branchName>
