@@ -6,9 +6,9 @@
 * ~# ip addr flush dev \<dev>
 
 ## route
+* ~# ip rout flush cache
 * ~# ip rout add/del/repl default dev \<dev>
-* ~# ip rout add/del/repl default dev \<dev>
-* ~# ip rout add/del/repl \<subnet/mask> via dev \<dev>
+* ~# ip rout add/del/repl default/\<subnet/mask> via \<addr> [dev \<dev>]
 * ~# ip rout add/del/repl \<subnet/mask> via \<addr/mask> dev \<dev>
 
 ## link
