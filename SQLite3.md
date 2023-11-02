@@ -16,4 +16,13 @@
 * ### delete
   * \> DROP TABLE \<table>
 
-## SQL
+## manage records
+* ### insert
+  * \> INSERT INTO \<table> [(field1,field2..)]
+  * \> VALUES ('value1','value2'..);
+* ### show
+  * \> .mode line/column/...
+  * \> .header on/off
+  * \> .width \<w1> \<w2> ...
+  * \> SELECT * FROM \<table>
+
