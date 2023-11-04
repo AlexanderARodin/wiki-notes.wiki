@@ -1,0 +1,1 @@
+[^ go Home ^](https://github.com/AlexanderARodin/wiki-notes/wiki)
