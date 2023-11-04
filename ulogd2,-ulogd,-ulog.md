@@ -14,7 +14,7 @@
     sync=1
 
 ### logging in SQLite3
-* ~# apt install ulogd2-sqlite3
+#### [~# apt install ulogd2-sqlite3]
     stack=log02:NFLOG,base1:BASE,ifi1:IFINDEX,ip2str1:IP2STR,sqlite_02:SQLITE3
     [log02]
     group=2
