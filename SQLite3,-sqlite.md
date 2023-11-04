@@ -1,3 +1,11 @@
+## installation
+### main package
+* ~# `apt install -y sqlite3`
+### plugin from ulogd2
+* ~# `apt install -y ulogd2-sqlite3`
+
+***
+
 ## simple startup
 * ~$ echo .help | sqlite3 | less
 * ~$ sqlite3 \<file.db>
