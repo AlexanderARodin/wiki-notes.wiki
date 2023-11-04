@@ -3,6 +3,8 @@
 #### plugin for sqlite3 logging
 * ~# `apt install -y ulogd2-sqlite3`
 
+***
+
 ## send from NFTables
 * \<some-action> log [\"prefix\"] **group \<N>**
 
