@@ -1,6 +1,6 @@
 * ## root & sudo 
   * ~# apt install sudo
-  * ~# sudo usermod -aG sudo \<admin>
+  * ~# usermod -aG sudo \<admin>
   * "_PermitRootLogin no_" in /etc/ssh/sshd_config
   * ssh-copy-id -p \<port> \<admin>@\<server>
 
