@@ -3,11 +3,11 @@
    * :q!		quit without saving
    * :wq		write (save) and quit
    * :w		saving
-   * :w!<file>	input new file name and save to
+   * :w!\<file>	input new file name and save to
    * :!<command>	input shell command
-   * :r <file> 	insert <file> in the next line
-   * :e <file>	insert <file> in the cursor pos
-   * :tabe <file>	open <file> in new tab
+   * :r \<file> 	insert \<file> in the next line
+   * :e \<file>	insert \<file> in the cursor pos
+   * :tabe \<file>	open \<file> in new tab
    * :vsp/sp		vertical/horizontal split
    * :r!<command>	do shell-command and insert output to editor
    * :bnext (or :bn)	go to next buffer
